@@ -1,4 +1,7 @@
 class Solution {
+
+    //time : O(n+m)
+    // space : o(1)
     public boolean isAnagram(String s, String t) {
         // check the length
         if(s.length()!=t.length()){
@@ -29,5 +32,26 @@ class Solution {
             }
         }
         return true;
+    }
+}
+
+
+// 2nd method
+// time 0 : O(mlogm + nlogn)
+// space : O(m+n);
+class Solution {
+    public boolean isAnagram(String s, String t) {
+        // check the length
+        if(s.length()!=t.length()){
+            return false;
+        }
+
+        char[] ch1 = s.toCharArray();
+        char[] ch2 = t.toCharArray();
+
+        Arrays.sort(ch1);
+        Arrays.sort(ch2);
+
+        return Arrays.equals(ch1,ch2);
     }
 }
