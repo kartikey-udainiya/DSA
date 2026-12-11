@@ -5,7 +5,7 @@
 5. Number of distinct island.java ( good question , the problem was simple except how to store unqiue shapes) - done
    1. link - https://www.geeksforgeeks.org/problems/number-of-distinct-islands/1
    2. imp - storing shapes in set
-6. BipartiteGraphBFS.java
+6. BipartiteGraphBFS.java - done
     1. learning = how to convert edges given as in[][] edge into Adj list
    2. learning = flipping of colors
 7. CycleDetection in Directed Graph DFS
