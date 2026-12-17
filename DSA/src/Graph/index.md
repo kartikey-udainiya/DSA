@@ -8,9 +8,9 @@
 6. BipartiteGraphBFS.java and BipartiteDFS - done
     1. learning = how to convert edges given as in[][] edge into Adj list
    2. learning = flipping of colors
-7. CycleDetection in Directed Graph DFS
+7. CycleDetection in Directed Graph DFS - done
    1. learning - how to follow one path and if ans not found on that path then move away.
-8. LC802 - eventual safe states
+8. LC802 - eventual safe states - done
    1. imp - revise - high chances that you might forget.
 9. Kahn' algorithm or topological sort.java
 10. Cycle Detection Directed graph using Kahn or topo-sort (BFS);
