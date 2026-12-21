@@ -12,16 +12,16 @@
    1. learning - how to follow one path and if ans not found on that path then move away.
 8. LC802 - eventual safe states - done
    1. imp - revise - high chances that you might forget.
-9. Kahn' algorithm or topological sort.java
-10. Cycle Detection Directed graph using Kahn or topo-sort (BFS);
+9. Kahn' algorithm or topological sort.java - done
+10. Cycle Detection Directed graph using Kahn or topo-sort (BFS); - done
     1. learning = how to reverse the direction of the graph
     2. solving = LC802 using BFS or Topo sort using bfs or kahn algo (three are same)
-11. TopologicalSortDFS.java 
+11. TopologicalSortDFS.java - done
     1. link - https://www.geeksforgeeks.org/problems/topological-sort/1
     2. Learning = Topo sort only works in DAG if it is not DAG then Topo sort will not process all nodes.
     3. learning = it can be used to find where there is a cycle or DAG.
-10. LC207 - course Schedule I
-11. LC210 - course Schedule II
+10. LC207 - course Schedule I - done
+11. LC210 - course Schedule II - done
 12. LC269 -  brilliant problem with many edges cases must solve.
 13. Shortest Path DAG using Topo-sort.java :
     1. problem is about find the shortest path of every node from the Source node
